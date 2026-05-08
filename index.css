@@ -1,0 +1,41 @@
+h1{
+    color: yellow;
+    text-shadow: 2px 2px 3px red;
+}
+
+/*div de la pantalla de ingreso*/
+.div1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    padding-top: 150px;
+    text-align: center;
+    color: azure;
+    background-image: url("imagenes/qXAEzyIBrm_720x0__1.jpg");
+    width: 850px;
+    height: 800px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+#div2 {
+    color: white;
+    text-align: center;
+    border: solid black;
+    width: 500px;
+    height: 600px;
+    background-image: url("imagenes/istockphoto-458575091-612x612.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    
+}
+
+.nuevo {
+    color: blue;
+    text-shadow: 2px 2px 3px yellow;
+}
+
+body{
+    background-color: black;
+}

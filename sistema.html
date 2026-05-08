@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div id="div2" style="margin-left: 200px">
+    <h1>FORMULARIO DE AFILIACION</h1>
+        <form>
+            <p>Nombre: <input type="text" name="nombre" placeholder="Ingrese su nombre completo" required></p>
+            <p>DNI: <input type="number" name="dni" required></p>
+            <p>Email: <input type="email" name="email" required></p>
+            <p>Fecha Nacimiento: <input type="date" name="fecha" ></p>
+            <p>Sexo: Femenino <input type="radio" name="genero" value="femeino">
+                     Maculino <input type="radio" name="genero" value="masculino"></p>
+            <p><button>AFILIAR</button></p>
+        </form>
+    </div>
+    <br>
+    <div id="div2">
+    <h1 class="nuevo">BUSQUEDA DE AUTO</h1>
+    <form>
+        <p>Modelo: MODELO1 <input type="checkbox" name="modelo" value="modelo1">
+                   MODELO2 <input type="checkbox" name="modelo" id="modelo2">
+                   MODELO3 <input type="checkbox" name="modelo" id="modelo3">
+        </p>
+        <p>Color: BLANCO <input type="radio" name="color" id="blanco">
+                  NEGRO <input type="radio" name="color" id="negro">
+                  ROJO <input type="radio" name="color" id="rojo">
+        </p>
+        <p>Marca:   
+            <select name="marca">
+                <option disabled selected></option>
+                <option>Ferrari</option>
+                <option>Mercedes-Benz</option>
+                <option>Red Bull</option>
+                <option>McLaren</option>
+            </select>
+        </p>
+        <p><strong>Ciudad: <input type="text" name="ciudad" placeholder="Ingrese su ciudad"></strong></p>
+        <p>Comentarios: <textarea></textarea></p>
+        <p><button>BUSCAR</button></p>
+    </form>
+    </div>
+
+</body>
+</html>
